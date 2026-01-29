@@ -1,4 +1,18 @@
 module Reranker
   VERSION: String
-  # See the writing guide of rbs: https://github.com/ruby/rbs#guides
+
+  class Error < StandardError
+  end
+
+  class Scorer
+    def score(list_a: Array[Hash[Symbol, untyped]], list_b: Array[Hash[Symbol, untyped]] | nil, query: String | nil) -> Array[Hash[Symbol, untyped]]
+  end
+
+  class RandomScorer < Scorer
+  end
+
+  class Reranker
+    def initialize(scorer: Scorer) -> void
+    def rerank(list_a: Array[Hash[Symbol, untyped]], list_b: Array[Hash[Symbol, untyped]] | nil, query: String | nil) -> Array[Hash[Symbol, untyped]]
+  end
 end

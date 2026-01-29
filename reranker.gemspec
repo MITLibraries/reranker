@@ -8,8 +8,8 @@ Gem::Specification.new do |spec|
   spec.authors = ["Jeremy Prevost"]
   spec.email = ["JPrevost@users.noreply.github.com"]
 
-  spec.summary = "TODO: Write a short summary, because RubyGems requires one."
-  spec.description = "TODO: Write a longer description or delete this line."
+  spec.summary = "A flexible Ruby library for reranking arrays of items using pluggable scorers."
+  spec.description = "Reranker provides a simple way to rerank search results or any array of items by applying custom scoring algorithms. Supports pluggable scorers for extensibility, including query-aware reranking."
   spec.homepage = "TODO: Put your gem's website or public repo URL here."
   spec.license = "MIT"
   spec.required_ruby_version = ">= 3.1.0"
@@ -35,6 +35,8 @@ Gem::Specification.new do |spec|
 
   # Uncomment to register a new dependency of your gem
   # spec.add_dependency "example-gem", "~> 1.0"
+
+  spec.add_development_dependency "debug"
 
   # For more information and examples about making a new gem, check out our
   # guide at: https://bundler.io/guides/creating_gem.html
