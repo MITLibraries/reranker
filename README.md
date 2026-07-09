@@ -4,16 +4,19 @@ A flexible Ruby library for reranking arrays of items using pluggable scorers. U
 
 ## Installation
 
-Install the gem and add to the application's Gemfile by executing:
+Reranker is distributed from GitHub releases rather than RubyGems. Add it to an application's Gemfile with a tagged release:
 
-```bash
-bundle add reranker
+```ruby
+gem "reranker", git: "https://github.com/MITLibraries/reranker.git", tag: "v0.1.0"
 ```
 
-If bundler is not being used to manage dependencies, install the gem by executing:
+> [!NOTE]
+> If you find this gem useful and would prefer we distribute via RubyGems let us know.
+
+Then install it with Bundler:
 
 ```bash
-gem install reranker
+bundle install
 ```
 
 ## Usage
@@ -73,7 +76,7 @@ result.each { |item| puts item[:content] }
 
 After checking out the repo, run `bin/setup` to install dependencies. Then, run `bundle exec rake test` to run the tests. You can also run `bin/console` for an interactive prompt that will allow you to experiment.
 
-To install this gem onto your local machine, run `bundle exec rake install`. To release a new version, update the version number in `version.rb`, and then run `bundle exec rake release`, which will create a git tag for the version, push git commits and the created tag, and push the `.gem` file to [rubygems.org](https://rubygems.org).
+To install this gem onto your local machine, run `bundle exec rake install`. To release a new version for application use, update the version number in `version.rb`, update `CHANGELOG.md`, merge the changes to `main`, and create a GitHub Release with a matching tag such as `v0.1.0`. Applications should reference the release tag in their Gemfile.
 
 ## Contributing
 
