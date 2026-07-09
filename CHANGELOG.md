@@ -1,5 +1,6 @@
 ## [Unreleased]
 
-## [0.1.0] - 2026-01-09
+## [0.1.0] - 2026-07-09
 
-- Initial release
+- Initial public release
+- Supports Random, Zipper, Simple, and ZScore ranking algorithms
