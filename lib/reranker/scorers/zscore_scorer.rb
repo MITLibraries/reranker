@@ -13,7 +13,7 @@ module Reranker
     # @param list_a [Array<Hash>] The first list of items
     # @param list_b [Array<Hash>] The second list of items (optional)
     # @param query [String] Ignored
-    # @return [Array<Hash>] All items from both lists in random order
+    # @return [Array<Hash>] All items from both lists in reranked order
     def score(list_a, list_b = nil, query: nil)
       # First we normalize each list individually
       normalized_list_a = normalize_individual_list(list_a)
@@ -55,11 +55,11 @@ module Reranker
       mean = scores.mean
       std = scores.standard_deviation
 
-      list.each do |item|
+      list.map do |item|
+        item = item.dup
         item[:normalized_score] = std.positive? ? normalize(item.fetch(:score, 0).to_f, mean, std) : 0.0
+        item
       end
-
-      list
     end
 
   end

@@ -2,7 +2,6 @@
 
 require "test_helper"
 require 'yaml'
-require 'debug'
 
 class TestZscoreScorer < Minitest::Test
   def test_zscore_scorer_initialization
@@ -18,5 +17,16 @@ class TestZscoreScorer < Minitest::Test
     result = scorer.score(list_a, list_b)
 
     assert_equal 220, result.size
+  end
+
+  def test_zscore_scorer_does_not_mutate_inputs
+    scorer = Reranker::ZscoreScorer.new
+    list_a = [{ content: "A1", score: 1 }, { content: "A2", score: 2 }]
+    list_b = [{ content: "B1", score: 10 }, { content: "B2", score: 20 }]
+
+    scorer.score(list_a, list_b)
+
+    refute list_a.any? { |item| item.key?(:normalized_score) || item.key?(:renormalized_score) }
+    refute list_b.any? { |item| item.key?(:normalized_score) || item.key?(:renormalized_score) }
   end
 end
