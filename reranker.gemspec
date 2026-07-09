@@ -31,8 +31,7 @@ Gem::Specification.new do |spec|
   spec.executables = spec.files.grep(%r{\Aexe/}) { |f| File.basename(f) }
   spec.require_paths = ["lib"]
 
-  # Uncomment to register a new dependency of your gem
-  spec.add_dependency "enumerable-stats"
+  spec.add_dependency "enumerable-stats", ">= 1.0", "< 2.0"
 
   spec.add_development_dependency "debug"
   spec.add_development_dependency "rdoc"

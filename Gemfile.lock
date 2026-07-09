@@ -2,7 +2,7 @@ PATH
   remote: .
   specs:
     reranker (0.1.0)
-      enumerable-stats
+      enumerable-stats (>= 1.0, < 2.0)
 
 GEM
   remote: https://rubygems.org/
@@ -41,7 +41,6 @@ PLATFORMS
 
 DEPENDENCIES
   debug
-  enumerable-stats
   irb
   minitest (~> 5.16)
   rake (~> 13.0)
