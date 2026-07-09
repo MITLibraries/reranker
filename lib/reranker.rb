@@ -3,6 +3,9 @@
 require_relative "reranker/version"
 require_relative "reranker/scorer"
 require_relative "reranker/scorers/random_scorer"
+require_relative "reranker/scorers/simple_scorer"
+require_relative "reranker/scorers/zipper_merge_scorer"
+require_relative "reranker/scorers/zscore_scorer"
 
 module Reranker
   class Error < StandardError; end

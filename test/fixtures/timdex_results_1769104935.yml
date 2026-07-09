@@ -1,0 +1,999 @@
+---
+- :api: timdex
+  :title: 'InMind : mobile application for sharing the status of serious stuff'
+  :creators: []
+  :eyebrow: DSpace@MIT (MIT Research)
+  :source: DSpace@MIT
+  :year: '2014'
+  :format: Thesis
+  :links:
+  - kind: full record
+    url: https://dspace.example.edu/handle/1721.1/91447
+    text: View full record
+  :citation: 'Chen, Joy C., M. Eng. Massachusetts Institute of Technology (2014):
+    InMind : mobile application for sharing the status of serious stuff. Massachusetts
+    Institute of Technology. Thesis. https://dspace.example.edu/handle/1721.1/91447'
+  :identifier: dspace:1721.1-91447
+  :summary: Individuals under unusual stress, whether due to bereavement, illness,
+    serious conflict, or other transitions can benefit from social support. Support
+    is a valuable resource, but there are many psychological and technical obstacles
+    that can get between an individual and those he gets support from. I am studying
+    how the needs of these individuals are met or not met, how technology is involved,
+    and what can help. To compliment and improve upon existing communication strategies,
+    I designed InMind, an Android application that mediates life-issue tracking between
+    close relations. InMind helps individuals communicate the status of important
+    topics in their lives and express their thoughts related to the topics, adding
+    to awareness of these issues. We deployed InMind for 3 weeks, with 7 groups of
+    size 3 to 4 each. Only one group had full participation, while the others were
+    dominated by 1 or 2 participants. By the end, the participants sent over 1000
+    messages through InMind and they reported better than average usability experience
+    (p=0.0136). A majority of the users brought topics from within InMind to other
+    media, such as emails or phone calls. Interview results from 15 participants showed
+    strong asymmetry in awareness and different preferences for degree of sharing
+    and support from loved ones. Participants were split between those who were sensitive
+    to the privacy of their status and a few who would prefer that everything be public.
+    There were often only a few active participants within a group; the active participants
+    found value in using InMind for self-reflection. Conducting studies that study
+    strong-tie relationships have to overcome the difficulty of getting participation
+    from each member of the relationship.
+  :publisher:
+  :location:
+  :subjects:
+  - Electrical Engineering and Computer Science.
+  :score: '22.705816'
+  :content_type: Thesis
+  :date_range:
+  :dates:
+  - kind: Publication date
+    value: '2014'
+    range:
+  :contributors:
+  - kind: advisor
+    value: Rosalind Picard.
+  - kind: author
+    value: Chen, Joy C., M. Eng. Massachusetts Institute of Technology
+  - kind: other
+    value: Massachusetts Institute of Technology. Department of Electrical Engineering
+      and Computer Science.
+  - kind: department
+    value: Massachusetts Institute of Technology. Department of Electrical Engineering
+      and Computer Science.
+  :highlight:
+  - matchedField: citation
+    matchedPhrases:
+    - 'Massachusetts Institute of Technology (2014): InMind : mobile application for
+      sharing the status of serious <span class="highlight">stuff</span>'
+  - matchedField: title
+    matchedPhrases:
+    - 'InMind : mobile application for sharing the status of serious <span class="highlight">stuff</span>'
+  :source_link: https://dspace.example.edu/handle/1721.1/91447
+- :api: timdex
+  :title: 'A proposal for the inhabitation of space ... : or how to put more stuff
+    in less space Mark D. Jewell.'
+  :creators: []
+  :eyebrow: DSpace@MIT (MIT Research)
+  :source: DSpace@MIT
+  :year: '2001'
+  :format: Thesis
+  :links:
+  - kind: full record
+    url: https://dspace.example.edu/handle/1721.1/67534
+    text: View full record
+  :citation: 'Jewell, Mark D. (Mark David), 1973- (2001): A proposal for the inhabitation
+    of space ... : or how to put more stuff in less space Mark D. Jewell.. Massachusetts
+    Institute of Technology. Thesis. https://dspace.example.edu/handle/1721.1/67534'
+  :identifier: dspace:1721.1-67534
+  :summary: This thesis is based on the premise that a need exists for the densification
+    of our existing urban centers. The investigation then becomes how to put more
+    stuff in less space. The objective, however, is not a technical optimization exercise,
+    but rather the pursuit of a palatable set of ideas that enable densification.
+    This presupposes an essential net gain from the trading of personal space for
+    'architectural value.' Consequently, the thesis is a quest for alternate processes
+    that will lead to unconventional built form. The project outlines a set of episodes
+    that attempt to abstract or develop criteria that can then be executed in the
+    creation of more compact and rewarding environments. Each episode has its own
+    focus and a limited dependency on the criteria of the others.
+  :publisher:
+  :location:
+  :subjects:
+  - Architecture.
+  :score: '18.548126'
+  :content_type: Thesis
+  :date_range:
+  :dates:
+  - kind: Publication date
+    value: '2001'
+    range:
+  :contributors:
+  - kind: advisor
+    value: Paul Lukez.
+  - kind: author
+    value: Jewell, Mark D. (Mark David), 1973-
+  - kind: other
+    value: Massachusetts Institute of Technology. Dept. of Architecture.
+  - kind: department
+    value: Massachusetts Institute of Technology. Dept. of Architecture.
+  :highlight:
+  - matchedField: summary
+    matchedPhrases:
+    - The investigation then becomes how to put more <span class="highlight">stuff</span>
+      in less space.
+  - matchedField: citation
+    matchedPhrases:
+    - '. : or how to put more <span class="highlight">stuff</span> in less space Mark
+      D. Jewell.. Massachusetts Institute of Technology.'
+  - matchedField: title
+    matchedPhrases:
+    - '. : or how to put more <span class="highlight">stuff</span> in less space Mark
+      D. Jewell.'
+  :source_link: https://dspace.example.edu/handle/1721.1/67534
+- :api: timdex
+  :title: Scene parsing through ADE20K dataset
+  :creators: []
+  :eyebrow: DSpace@MIT (MIT Research)
+  :source: DSpace@MIT
+  :year: '2017'
+  :format: Article
+  :links:
+  - kind: full record
+    url: https://dspace.example.edu/handle/1721.1/124982
+    text: View full record
+  :citation: 'Zhou, Bolei, et al., "Scene parsing through ADE20K dataset." Proceedings,
+    30th IEEE Conference on Computer Vision and Pattern Recognition (CVPR) (Piscataway,
+    N.J.: IEEE, 2017): p. 5122-30 doi 10.1109/CVPR.2017.544 ©2017 Author(s)'
+  :identifier: dspace:1721.1-124982
+  :summary: Scene parsing, or recognizing and segmenting objects and stuff in an image,
+    is one of the key problems in computer vision. Despite the community's efforts
+    in data collection, there are still few image datasets covering a wide range of
+    scenes and object categories with dense and detailed annotations for scene parsing.
+    In this paper, we introduce and analyze the ADE20K dataset, spanning diverse annotations
+    of scenes, objects, parts of objects, and in some cases even parts of parts. A
+    scene parsing benchmark is built upon the ADE20K with 150 object and stuff classes
+    included. Several segmentation baseline models are evaluated on the benchmark.
+    A novel network design called Cascade Segmentation Module is proposed to parse
+    a scene into stuff, objects, and object parts in a cascade and improve over the
+    baselines. We further show that the trained scene parsing networks can lead to
+    applications such as image content removal and scene synthesis. ©2017 Paper presented
+    at the 30th IEEE Conference on Computer Vision and Pattern Recognition (CVPR 2017),
+    July 21-26, 2017, Honolulu, Hawaii.
+  :publisher:
+  :location:
+  :subjects: []
+  :score: '14.066553'
+  :content_type: Article
+  :date_range:
+  :dates:
+  - kind: Publication date
+    value: '2017'
+    range:
+  :contributors:
+  - kind: author
+    value: Zhou, Bolei
+  - kind: author
+    value: Zhao, Hang
+  - kind: author
+    value: Puig Fernandez, Francesco Xavier
+  - kind: author
+    value: Fidler, Sanja
+  - kind: author
+    value: Barriuso, Adela
+  - kind: author
+    value: Torralba, Antonio
+  - kind: department
+    value: Massachusetts Institute of Technology. Department of Electrical Engineering
+      and Computer Science
+  - kind: department
+    value: Massachusetts Institute of Technology. Computer Science and Artificial
+      Intelligence Laboratory
+  :highlight:
+  - matchedField: summary
+    matchedPhrases:
+    - Scene parsing, or recognizing and segmenting objects and <span class="highlight">stuff</span>
+      in an image, is one of the key problems
+    - A scene parsing benchmark is built upon the ADE20K with 150 object and <span
+      class="highlight">stuff</span> classes included.
+    - A novel network design called Cascade Segmentation Module is proposed to parse
+      a scene into <span class="highlight">stuff</span>, objects
+  :source_link: https://dspace.example.edu/handle/1721.1/124982
+- :api: timdex
+  :title: 'Data Bites: Backing up your stuff | News'
+  :creators: []
+  :eyebrow: MIT Libraries Website
+  :source: MIT Libraries Website
+  :year: '2025'
+  :format: Website
+  :links:
+  - kind: full record
+    url: https://libraries.example.edu/news/data-bites-backing-up-your-stuff/33170/
+    text: View full record
+  :citation: 'MIT Libraries. Data Bites: Backing up your stuff | News. Website. https://libraries.example.edu/news/data-bites-backing-up-your-stuff/33170/'
+  :identifier: mitlibwebsite:e731f747b552c607e1b36a9520c6ea36
+  :summary:
+  :publisher:
+  :location:
+  :subjects: []
+  :score: '13.735584'
+  :content_type: Website
+  :date_range:
+  :dates:
+  - kind: Accessed
+    value: '2025-12-16T15:34:13.113158+00:00'
+    range:
+  :contributors:
+  - kind: creator
+    value: MIT Libraries
+  :highlight:
+  - matchedField: citation
+    matchedPhrases:
+    - 'Data Bites: Backing up your <span class="highlight">stuff</span> | News.'
+    - Website. https://libraries.example.edu/news/data-bites-backing-up-your-<span class="highlight">stuff</span>/33170/
+  - matchedField: title
+    matchedPhrases:
+    - 'Data Bites: Backing up your <span class="highlight">stuff</span> | News'
+  :source_link: https://libraries.example.edu/news/data-bites-backing-up-your-stuff/33170/
+- :api: timdex
+  :title: 'Data bites: Backing up your stuff | News'
+  :creators: []
+  :eyebrow: MIT Libraries Website
+  :source: MIT Libraries Website
+  :year: '2025'
+  :format: Website
+  :links:
+  - kind: full record
+    url: https://libraries.example.edu/news/data-bites-backing-up-your-stuff-7/40333/
+    text: View full record
+  :citation: 'MIT Libraries. Data bites: Backing up your stuff | News. Website. https://libraries.example.edu/news/data-bites-backing-up-your-stuff-7/40333/'
+  :identifier: mitlibwebsite:3a5e5580f957517e22475467045596e2
+  :summary:
+  :publisher:
+  :location:
+  :subjects: []
+  :score: '13.634939'
+  :content_type: Website
+  :date_range:
+  :dates:
+  - kind: Accessed
+    value: '2025-12-16T15:34:13.113158+00:00'
+    range:
+  :contributors:
+  - kind: creator
+    value: MIT Libraries
+  :highlight:
+  - matchedField: citation
+    matchedPhrases:
+    - 'Data bites: Backing up your <span class="highlight">stuff</span> | News.'
+    - Website. https://libraries.example.edu/news/data-bites-backing-up-your-<span class="highlight">stuff</span>-7/40333/
+  - matchedField: title
+    matchedPhrases:
+    - 'Data bites: Backing up your <span class="highlight">stuff</span> | News'
+  :source_link: https://libraries.example.edu/news/data-bites-backing-up-your-stuff-7/40333/
+- :api: timdex
+  :title: 'Data Bites: Backing Up Your Stuff | News'
+  :creators: []
+  :eyebrow: MIT Libraries Website
+  :source: MIT Libraries Website
+  :year: '2025'
+  :format: Website
+  :links:
+  - kind: full record
+    url: https://libraries.example.edu/news/data-bites-backing-up-your-stuff-5/39416/
+    text: View full record
+  :citation: 'MIT Libraries. Data Bites: Backing Up Your Stuff | News. Website. https://libraries.example.edu/news/data-bites-backing-up-your-stuff-5/39416/'
+  :identifier: mitlibwebsite:0d3db803668d6322d7dca41e56ada2d4
+  :summary:
+  :publisher:
+  :location:
+  :subjects: []
+  :score: '13.634939'
+  :content_type: Website
+  :date_range:
+  :dates:
+  - kind: Accessed
+    value: '2025-12-16T15:34:13.113158+00:00'
+    range:
+  :contributors:
+  - kind: creator
+    value: MIT Libraries
+  :highlight:
+  - matchedField: citation
+    matchedPhrases:
+    - 'Data Bites: Backing Up Your <span class="highlight">Stuff</span> | News.'
+    - Website. https://libraries.example.edu/news/data-bites-backing-up-your-<span class="highlight">stuff</span>-5/39416/
+  - matchedField: title
+    matchedPhrases:
+    - 'Data Bites: Backing Up Your <span class="highlight">Stuff</span> | News'
+  :source_link: https://libraries.example.edu/news/data-bites-backing-up-your-stuff-5/39416/
+- :api: timdex
+  :title: 'Data bites: Backing up your stuff | News'
+  :creators: []
+  :eyebrow: MIT Libraries Website
+  :source: MIT Libraries Website
+  :year: '2025'
+  :format: Website
+  :links:
+  - kind: full record
+    url: https://libraries.example.edu/news/data-bites-backing-up-your-stuff-6/39835/
+    text: View full record
+  :citation: 'MIT Libraries. Data bites: Backing up your stuff | News. Website. https://libraries.example.edu/news/data-bites-backing-up-your-stuff-6/39835/'
+  :identifier: mitlibwebsite:082c6393b8577f452938ddc3ffb7a150
+  :summary:
+  :publisher:
+  :location:
+  :subjects: []
+  :score: '13.634939'
+  :content_type: Website
+  :date_range:
+  :dates:
+  - kind: Accessed
+    value: '2025-12-16T15:34:13.113158+00:00'
+    range:
+  :contributors:
+  - kind: creator
+    value: MIT Libraries
+  :highlight:
+  - matchedField: citation
+    matchedPhrases:
+    - 'Data bites: Backing up your <span class="highlight">stuff</span> | News.'
+    - Website. https://libraries.example.edu/news/data-bites-backing-up-your-<span class="highlight">stuff</span>-6/39835/
+  - matchedField: title
+    matchedPhrases:
+    - 'Data bites: Backing up your <span class="highlight">stuff</span> | News'
+  :source_link: https://libraries.example.edu/news/data-bites-backing-up-your-stuff-6/39835/
+- :api: timdex
+  :title: 'Data Bites: Backing up your stuff | News'
+  :creators: []
+  :eyebrow: MIT Libraries Website
+  :source: MIT Libraries Website
+  :year: '2025'
+  :format: Website
+  :links:
+  - kind: full record
+    url: https://libraries.example.edu/news/data-bites-backing-up-your-stuff-4/38742/
+    text: View full record
+  :citation: 'MIT Libraries. Data Bites: Backing up your stuff | News. Website. https://libraries.example.edu/news/data-bites-backing-up-your-stuff-4/38742/'
+  :identifier: mitlibwebsite:0a5e57d1e9ff0baa865eb509071d357d
+  :summary:
+  :publisher:
+  :location:
+  :subjects: []
+  :score: '13.634939'
+  :content_type: Website
+  :date_range:
+  :dates:
+  - kind: Accessed
+    value: '2025-12-16T15:34:13.113158+00:00'
+    range:
+  :contributors:
+  - kind: creator
+    value: MIT Libraries
+  :highlight:
+  - matchedField: citation
+    matchedPhrases:
+    - 'Data Bites: Backing up your <span class="highlight">stuff</span> | News.'
+    - Website. https://libraries.example.edu/news/data-bites-backing-up-your-<span class="highlight">stuff</span>-4/38742/
+  - matchedField: title
+    matchedPhrases:
+    - 'Data Bites: Backing up your <span class="highlight">stuff</span> | News'
+  :source_link: https://libraries.example.edu/news/data-bites-backing-up-your-stuff-4/38742/
+- :api: timdex
+  :title: 'Data Bites: Backing up your stuff | News'
+  :creators: []
+  :eyebrow: MIT Libraries Website
+  :source: MIT Libraries Website
+  :year: '2025'
+  :format: Website
+  :links:
+  - kind: full record
+    url: https://libraries.example.edu/news/data-bites-backing-up-your-stuff-2/33767/
+    text: View full record
+  :citation: 'MIT Libraries. Data Bites: Backing up your stuff | News. Website. https://libraries.example.edu/news/data-bites-backing-up-your-stuff-2/33767/'
+  :identifier: mitlibwebsite:b5dceff4e521c81ad21e0dc7f31a26e3
+  :summary:
+  :publisher:
+  :location:
+  :subjects: []
+  :score: '13.634939'
+  :content_type: Website
+  :date_range:
+  :dates:
+  - kind: Accessed
+    value: '2025-12-16T15:34:13.113158+00:00'
+    range:
+  :contributors:
+  - kind: creator
+    value: MIT Libraries
+  :highlight:
+  - matchedField: citation
+    matchedPhrases:
+    - 'Data Bites: Backing up your <span class="highlight">stuff</span> | News.'
+    - Website. https://libraries.example.edu/news/data-bites-backing-up-your-<span class="highlight">stuff</span>-2/33767/
+  - matchedField: title
+    matchedPhrases:
+    - 'Data Bites: Backing up your <span class="highlight">stuff</span> | News'
+  :source_link: https://libraries.example.edu/news/data-bites-backing-up-your-stuff-2/33767/
+- :api: timdex
+  :title: 'Data Bites: Backing up your stuff | News'
+  :creators: []
+  :eyebrow: MIT Libraries Website
+  :source: MIT Libraries Website
+  :year: '2025'
+  :format: Website
+  :links:
+  - kind: full record
+    url: https://libraries.example.edu/news/data-bites-backing-up-your-stuff-3/38456/
+    text: View full record
+  :citation: 'MIT Libraries. Data Bites: Backing up your stuff | News. Website. https://libraries.example.edu/news/data-bites-backing-up-your-stuff-3/38456/'
+  :identifier: mitlibwebsite:5f22553e5877c715984b693cf52edc51
+  :summary:
+  :publisher:
+  :location:
+  :subjects: []
+  :score: '13.634939'
+  :content_type: Website
+  :date_range:
+  :dates:
+  - kind: Accessed
+    value: '2025-12-16T15:34:13.113158+00:00'
+    range:
+  :contributors:
+  - kind: creator
+    value: MIT Libraries
+  :highlight:
+  - matchedField: citation
+    matchedPhrases:
+    - 'Data Bites: Backing up your <span class="highlight">stuff</span> | News.'
+    - Website. https://libraries.example.edu/news/data-bites-backing-up-your-<span class="highlight">stuff</span>-3/38456/
+  - matchedField: title
+    matchedPhrases:
+    - 'Data Bites: Backing up your <span class="highlight">stuff</span> | News'
+  :source_link: https://libraries.example.edu/news/data-bites-backing-up-your-stuff-3/38456/
+- :api: timdex
+  :title: Designing and making stuff
+  :creators: []
+  :eyebrow: 'MIT Libraries Website: Guides'
+  :source: LibGuides
+  :year: '2012'
+  :format: Libguides
+  :links:
+  - kind: full record
+    url: https://libguides.example.edu/make
+    text: View full record
+  :citation: Designing and making stuff. MIT Libraries. libguides. https://libguides.example.edu/make
+  :identifier: libguides:guides-176341
+  :summary:
+  :publisher:
+  :location:
+  :subjects: []
+  :score: '10.825187'
+  :content_type: Libguides
+  :date_range:
+  :dates:
+  - kind: Created
+    value: '2012-12-22T01:56:40'
+    range:
+  :contributors:
+  :highlight:
+  - matchedField: citation
+    matchedPhrases:
+    - Designing and making <span class="highlight">stuff</span>. MIT Libraries. libguides.
+      https://libguides.example.edu/make
+  - matchedField: title
+    matchedPhrases:
+    - Designing and making <span class="highlight">stuff</span>
+  :source_link: https://libguides.example.edu/make
+- :api: timdex
+  :title: Obligations to Merely Statistical People
+  :creators: []
+  :eyebrow: DSpace@MIT (MIT Research)
+  :source: DSpace@MIT
+  :year: '2012'
+  :format: Article
+  :links:
+  - kind: full record
+    url: https://dspace.example.edu/handle/1721.1/85649
+    text: View full record
+  :citation: 'Hare, Caspar. "Obligations to Merely Statistical People." The Journal
+    of Philosophy 109.5/6 (2012): 378-390.'
+  :identifier: dspace:1721.1-85649
+  :summary: 'In some cases the morality of action is an inter‐personal affair. I am
+    obliged to do something and there is a person to whom I am obliged to do it. I
+    do wrong  and there is a person I wrong.  Some routine examples: I do wrong, and
+    wrong you, by doing something bad for you, by feeding you contaminated meat. I
+    do wrong, and wrong you, by failing to do something good for you, by ignoring
+    your S.O.S. I do wrong, and wrong you, by violating your rights, by stealing your
+    stuff. I do wrong, and wrong you, by disrespecting you, by brazenly discounting
+    your opinions.'
+  :publisher:
+  :location:
+  :subjects: []
+  :score: '10.768342'
+  :content_type: Article
+  :date_range:
+  :dates:
+  - kind: Publication date
+    value: 2012-05
+    range:
+  :contributors:
+  - kind: author
+    value: Hare, Caspar
+  - kind: department
+    value: Massachusetts Institute of Technology. Department of Linguistics and Philosophy
+  - kind: mitauthor
+    value: Hare, Caspar
+  :highlight:
+  - matchedField: summary
+    matchedPhrases:
+    - I do wrong, and wrong you, by violating your rights, by stealing your <span
+      class="highlight">stuff</span>.
+  :source_link: https://dspace.example.edu/handle/1721.1/85649
+- :api: timdex
+  :title: Point cloud segmentation for mobile robot manipulation
+  :creators: []
+  :eyebrow: DSpace@MIT (MIT Research)
+  :source: DSpace@MIT
+  :year: '2016'
+  :format: Thesis
+  :links:
+  - kind: full record
+    url: https://dspace.example.edu/handle/1721.1/106400
+    text: View full record
+  :citation: 'Zhu, Charlotte (2016): Point cloud segmentation for mobile robot manipulation.
+    Massachusetts Institute of Technology. Thesis. https://dspace.example.edu/handle/1721.1/106400'
+  :identifier: dspace:1721.1-106400
+  :summary: In this thesis, we develop a system for estimating a belief state for
+    a scene over multiple observations of the scene. Given as input a sequence of
+    observed RGB-D point clouds of a scene, a list of known objects in the scene and
+    their pose distributions as a prior, and a black-box object detector, our system
+    outputs a belief state of what is believed to be in the scene. This belief state
+    consists of the states of known objects, walls, the floor, and "stuff" in the
+    scene based on the observed point clouds. The system first segments the observed
+    point clouds and then incrementally updates the belief state with each segmented
+    point cloud.
+  :publisher:
+  :location:
+  :subjects:
+  - Electrical Engineering and Computer Science.
+  :score: '10.555579'
+  :content_type: Thesis
+  :date_range:
+  :dates:
+  - kind: Publication date
+    value: '2016'
+    range:
+  :contributors:
+  - kind: advisor
+    value: Tomás Lozano-Pérez.
+  - kind: author
+    value: Zhu, Charlotte
+  - kind: other
+    value: Massachusetts Institute of Technology. Department of Electrical Engineering
+      and Computer Science.
+  - kind: department
+    value: Massachusetts Institute of Technology. Department of Electrical Engineering
+      and Computer Science.
+  :highlight:
+  - matchedField: summary
+    matchedPhrases:
+    - This belief state consists of the states of known objects, walls, the floor,
+      and "<span class="highlight">stuff</span>" in the scene
+  :source_link: https://dspace.example.edu/handle/1721.1/106400
+- :api: timdex
+  :title: Contextual models for object detection using boosted random fields
+  :creators: []
+  :eyebrow: DSpace@MIT (MIT Research)
+  :source: DSpace@MIT
+  :year: '2004'
+  :format: Not specified
+  :links:
+  - kind: full record
+    url: https://dspace.example.edu/handle/1721.1/6740
+    text: View full record
+  :citation: 'Torralba, Antonio, Murphy, Kevin P., Freeman, William T. (2004-06-25):
+    Contextual models for object detection using boosted random fields. https://dspace.example.edu/handle/1721.1/6740'
+  :identifier: dspace:1721.1-6740
+  :summary: We seek to both detect and segment objects in images. To exploit both
+    local image data as well as contextual information, we introduce Boosted Random
+    Fields (BRFs), which uses Boosting to learn the graph structure and local evidence
+    of a conditional random field (CRF). The graph structure is learned by assembling
+    graph fragments in an additive model. The connections between individual pixels
+    are not very informative, but by using dense graphs, we can pool information from
+    large regions of the image; dense models also support efficient inference. We
+    show how contextual information from other objects can improve detection performance,
+    both in terms of accuracy and speed, by using a computational cascade. We apply
+    our system to detect stuff and things in office and street scenes.
+  :publisher:
+  :location:
+  :subjects:
+  - AI
+  - Object detection
+  - context
+  - boosting
+  - BP
+  - random fields
+  :score: '10.351061'
+  :content_type: Not specified
+  :date_range:
+  :dates:
+  - kind: Publication date
+    value: '2004-06-25'
+    range:
+  :contributors:
+  - kind: author
+    value: Torralba, Antonio
+  - kind: author
+    value: Murphy, Kevin P.
+  - kind: author
+    value: Freeman, William T.
+  :highlight:
+  - matchedField: summary
+    matchedPhrases:
+    - We apply our system to detect <span class="highlight">stuff</span> and things
+      in office and street scenes.
+  :source_link: https://dspace.example.edu/handle/1721.1/6740
+- :api: timdex
+  :title: Contextual models for object detection using boosted random fields
+  :creators: []
+  :eyebrow: DSpace@MIT (MIT Research)
+  :source: DSpace@MIT
+  :year: '2004'
+  :format: Not specified
+  :links:
+  - kind: full record
+    url: https://dspace.example.edu/handle/1721.1/30482
+    text: View full record
+  :citation: 'Torralba, Antonio, Murphy, Kevin P., Freeman, William T. (2004-06-25):
+    Contextual models for object detection using boosted random fields. https://dspace.example.edu/handle/1721.1/30482'
+  :identifier: dspace:1721.1-30482
+  :summary: We seek to both detect and segment objects in images.  To exploit both
+    local image data as well as contextual information, we introduce Boosted Random
+    Fields (BRFs), which uses Boosting to learn the graph structure and local evidence
+    of a conditional random field (CRF). The graph structure is learned by assembling
+    graph fragments in an additive model. The connections between individual pixels
+    are not very informative, but by using dense graphs, we can pool information from
+    large regions of the image; dense models also support efficient inference. We
+    show how contextual information from other objects can improve detection performance,
+    both in terms of accuracy and speed, by using a computational cascade. We apply
+    our system to detect stuff and things in office and street scenes.
+  :publisher:
+  :location:
+  :subjects:
+  - AI
+  - Object detection
+  - context
+  - boosting
+  - BP
+  - random fields
+  :score: '10.351061'
+  :content_type: Not specified
+  :date_range:
+  :dates:
+  - kind: Publication date
+    value: '2004-06-25'
+    range:
+  :contributors:
+  - kind: author
+    value: Torralba, Antonio
+  - kind: author
+    value: Murphy, Kevin P.
+  - kind: author
+    value: Freeman, William T.
+  :highlight:
+  - matchedField: summary
+    matchedPhrases:
+    - We apply our system to detect <span class="highlight">stuff</span> and things
+      in office and street scenes.
+  :source_link: https://dspace.example.edu/handle/1721.1/30482
+- :api: timdex
+  :title: At the interface of materials and objects in peripheral vision
+  :creators: []
+  :eyebrow: DSpace@MIT (MIT Research)
+  :source: DSpace@MIT
+  :year: '2016'
+  :format: Thesis
+  :links:
+  - kind: full record
+    url: https://dspace.example.edu/handle/1721.1/107873
+    text: View full record
+  :citation: 'Keshvari, Shaiyan (Shaiyan Oliver) (2016): At the interface of materials
+    and objects in peripheral vision. Massachusetts Institute of Technology. Thesis.
+    https://dspace.example.edu/handle/1721.1/107873'
+  :identifier: dspace:1721.1-107873
+  :summary: Humans are able to simultaneously perceive the world as discrete, distinct
+    "objects", as well as regions of statistical regularity, or "textures". This is
+    evident in the way we describe our perceptual world. A street is made up of concrete
+    and asphalt "stuff", while the people and dogs walking on it are the "things"
+    that make use of it. Both of these types of representation, however, are derived
+    from the same sensory input, and thus there must exist transformations that map
+    one to the other. A complete model of perception must account for these transformations.
+    I study the representations that lie at the interface of object and texture perception
+    in vision, focusing on utilizing the intrinsically impaired perception in the
+    periphery to disambiguate the predictions of different models. I find that many
+    seemingly separate perceptual phenomena in crowding can be better understood as
+    different aspects of a single underlying model. I extend this to the study of
+    material perception, and find that considering images of materials as visual textures
+    can explain human's ability to recognize materials in the periphery. Furthermore,
+    I examine how the limitations of peripheral vision affects the perception of visual
+    designs, namely webpages.
+  :publisher:
+  :location:
+  :subjects:
+  - Brain and Cognitive Sciences.
+  :score: '8.961935'
+  :content_type: Thesis
+  :date_range:
+  :dates:
+  - kind: Publication date
+    value: '2016'
+    range:
+  :contributors:
+  - kind: advisor
+    value: Ruth Rosenholtz.
+  - kind: author
+    value: Keshvari, Shaiyan (Shaiyan Oliver)
+  - kind: other
+    value: Massachusetts Institute of Technology. Department of Brain and Cognitive
+      Sciences.
+  - kind: department
+    value: Massachusetts Institute of Technology. Department of Brain and Cognitive
+      Sciences.
+  :highlight:
+  - matchedField: summary
+    matchedPhrases:
+    - A street is made up of concrete and asphalt "<span class="highlight">stuff</span>",
+      while the people and dogs walking on it are the
+  :source_link: https://dspace.example.edu/handle/1721.1/107873
+- :api: timdex
+  :title: '21W.730-4 Writing on Contemporary Issues: Food for Thought: Writing and
+    Reading about the Cultures of Food, Fall 2008'
+  :creators: []
+  :eyebrow: DSpace@MIT (MIT Research)
+  :source: DSpace@MIT
+  :year: '2008'
+  :format: Learning object
+  :links:
+  - kind: full record
+    url: https://dspace.example.edu/handle/1721.1/144330
+    text: View full record
+  :citation: 'Boiko, Karen (2008-12): 21W.730-4 Writing on Contemporary Issues: Food
+    for Thought: Writing and Reading about the Cultures of Food, Fall 2008. Learning
+    Object. https://dspace.example.edu/handle/1721.1/144330'
+  :identifier: dspace:1721.1-144330
+  :summary: "&quot;What people do with food is an act that reveals how they construe
+    the world.&quot; - Marcella Hazan, The Classic Italian Cookbook If you are what
+    you eat, what are you? Food is at once the stuff of life and a potent symbol;
+    it binds us to the earth, to our families, and to our cultures. In this class,
+    we explore many of the fascinating issues that surround food as both material
+    fact and personal and cultural symbol. We read essays by Toni Morrison, Michael
+    Pollan, Wendell Berry, and others on such topics as family meals, eating as an
+    &quot;agricultural act&quot; (Berry), slow food, and food's ability to awaken
+    us to &quot;our own powers of enjoyment&quot; (M. F. K. Fisher). We will also
+    read Pollan's most recent book, In Defense of Food, and discuss the issues it
+    raises as well as its rhetorical strategies. Assigned essays will grow out of
+    memories and the texts we read, and may include personal narrative as well as
+    essays that depend on research. Revision of essays and workshop review of writing
+    in progress are an important part of the class. Each student will make one oral
+    presentation in this class."
+  :publisher:
+  :location:
+  :subjects:
+  - food
+  - hunger
+  - good calories
+  - lipid hypothesis
+  - diet
+  - nutrients
+  - unhappy meals
+  - nutritionism
+  - cuisine
+  - carbohydrates
+  - fats
+  - proteins
+  - water
+  - plants
+  - animals
+  - fungus or fermented products like alcohol
+  - human cultures
+  - hunting and gathering
+  - farming
+  - ranching
+  - fishing
+  :score: '8.67102'
+  :content_type: Learning object
+  :date_range:
+  :dates:
+  - kind: Publication date
+    value: 2008-12
+    range:
+  :contributors:
+  - kind: author
+    value: Boiko, Karen
+  - kind: department
+    value: Massachusetts Institute of Technology. Program in Comparative Media Studies/Writing
+  :highlight:
+  - matchedField: summary
+    matchedPhrases:
+    - Food is at once the <span class="highlight">stuff</span> of life and a potent
+      symbol; it binds us to the earth, to our families, and
+  :source_link: https://dspace.example.edu/handle/1721.1/144330
+- :api: timdex
+  :title: 'Kipple kaboodle : reincarnating California city'
+  :creators: []
+  :eyebrow: DSpace@MIT (MIT Research)
+  :source: DSpace@MIT
+  :year: '2015'
+  :format: Thesis
+  :links:
+  - kind: full record
+    url: https://dspace.example.edu/handle/1721.1/97270
+    text: View full record
+  :citation: 'Pho, Susanna Wansan (2015): Kipple kaboodle : reincarnating California
+    city. Massachusetts Institute of Technology. Thesis. https://dspace.example.edu/handle/1721.1/97270'
+  :identifier: dspace:1721.1-97270
+  :summary: 'California City is a superlative shrinking suburb. Situated deep in the
+    Mojave Desert, the conditions that typically spur suburban shrinkage are exaggerated
+    here. As such, the city provides a singular opportunity to comment on the decline
+    of the road-centric, single family house dominated town typology within a specific
+    context. This thesis examines the decaying suburban condition and proposes an
+    architectural intervention that embraces a city''s collapse as analogous to death
+    and imagines a reincarnated future. It addresses the notion that shrinkage must
+    be either reversed or ameliorated and instead proposes that it be amplified and
+    radicalized. The architectural proposal is activated at two scales: that of the
+    landscape (or kaboodle) and that of the individual belonging (or kipple). As the
+    town grapples with death on a suburban scale, it encounters deeply personal questions
+    as an entire community. What does it mean when a city dies? How do those who must
+    remain grieve, come to terms with their loss, and move on? What becomes of the
+    corpse? The stuff of the suburb is examined in depth as the psyche of California
+    City and given architectural agency as the means by which the town is destroyed,
+    reconstituted and rebirthed anew. As it is abandoned, salvaged, catalogued, and
+    transformed, this suburban discharge slowly transforms the reincarnated city into
+    an archival catalog of a previous being: an enclavic representation of what was
+    lost.'
+  :publisher:
+  :location:
+  :subjects:
+  - Architecture.
+  :score: '8.3983965'
+  :content_type: Thesis
+  :date_range:
+  :dates:
+  - kind: Publication date
+    value: '2015'
+    range:
+  :contributors:
+  - kind: advisor
+    value: Arindam Dutta.
+  - kind: author
+    value: Pho, Susanna Wansan
+  - kind: other
+    value: Massachusetts Institute of Technology. Department of Architecture.
+  - kind: department
+    value: Massachusetts Institute of Technology. Department of Architecture.
+  :highlight:
+  - matchedField: summary
+    matchedPhrases:
+    - The <span class="highlight">stuff</span> of the suburb is examined in depth
+      as the psyche of California City and given architectural
+  :source_link: https://dspace.example.edu/handle/1721.1/97270
+- :api: timdex
+  :title: 'Essays on institutions and pre-founding experience : effects for technology-based
+    entrepreneurs in the US and China'
+  :creators: []
+  :eyebrow: DSpace@MIT (MIT Research)
+  :source: DSpace@MIT
+  :year: '2009'
+  :format: Thesis
+  :links:
+  - kind: full record
+    url: https://dspace.example.edu/handle/1721.1/53223
+    text: View full record
+  :citation: 'Eesley, Charles D. (Charles Eric) (2009): Essays on institutions and
+    pre-founding experience : effects for technology-based entrepreneurs in the US
+    and China. Massachusetts Institute of Technology. Thesis. https://dspace.example.edu/handle/1721.1/53223'
+  :identifier: dspace:1721.1-53223
+  :summary: 'This dissertation is composed of three essays. I look at the role of
+    two different but critical factors in shaping entrepreneurial outcomes: individual
+    level career history and the institutional context. My work spans two outcomes
+    in particular: individual decisions to choose high-tech entrepreneurial activities
+    and the strategies and outcomes of the entrepreneurial firms that are established.
+    Following an introductory chapter that overviews the entire dissertation, Chapter
+    Two discusses the use of alumni surveys as a methodology. The first of my three
+    empirical essays is Chapter Three, entitled "Cutting Your Teeth: Building on the
+    Micro-Foundations for Dynamic Capabilities with Edward Roberts, and investigates
+    whether prior founding experience improves subsequent start-up firm performance.
+    We draw on two strands of psychological theory - availability and partition dependence
+    - and tie them together with the idea that variation in managers'' cognitive representations
+    of the competitive landscape drives differences in firm outcomes. The results
+    of the study are consistent with an account where improved cognitive representations
+    form dynamic capabilities and competitive advantage but appear less consistent
+    with passive inheritance of search routines as a source of dynamic capabilities.
+    We examine performance produced by variation in career experience driving differences
+    in psychological biases. The second essay, "Who has ''The Right Stuff''? Human
+    Capital, Entrepreneurship and Institutional Change in China", examines a model
+    distinguishing barriers to entry from barriers to growth.'
+  :publisher:
+  :location:
+  :subjects:
+  - Sloan School of Management.
+  :score: '8.3983965'
+  :content_type: Thesis
+  :date_range:
+  :dates:
+  - kind: Publication date
+    value: '2009'
+    range:
+  :contributors:
+  - kind: advisor
+    value: Edward B. Roberts.
+  - kind: author
+    value: Eesley, Charles D. (Charles Eric)
+  - kind: other
+    value: Sloan School of Management.
+  - kind: department
+    value: Sloan School of Management.
+  :highlight:
+  - matchedField: summary
+    matchedPhrases:
+    - The second essay, "Who has 'The Right <span class="highlight">Stuff</span>'?
+  :source_link: https://dspace.example.edu/handle/1721.1/53223
+- :api: timdex
+  :title: 17.508 / 17.507 The Rise and Fall of Democracy/ Regime Change, Spring 2002
+  :creators: []
+  :eyebrow: DSpace@MIT (MIT Research)
+  :source: DSpace@MIT
+  :year: '2002'
+  :format: Learning object
+  :links:
+  - kind: full record
+    url: https://dspace.example.edu/handle/1721.1/145393
+    text: View full record
+  :citation: 'Lawson, Chappell (2002-06): 17.508 / 17.507 The Rise and Fall of Democracy/
+    Regime Change, Spring 2002. Learning Object. https://dspace.example.edu/handle/1721.1/145393'
+  :identifier: dspace:1721.1-145393
+  :summary: 'Coups, civil wars, revolutions, and peaceful transitions are the "real
+    stuff" of political science. They show us why politics matters, and they highlight
+    the consequences of political choices in times of institutional crisis. This course
+    will help you understand why democracies emerge and why they die, from ancient
+    times to the recent wave of democratization in Southern Europe, Eastern Europe,
+    and the developing world. Few things are more dramatic than the collapse of a
+    political system, whether through violent conflict or the peaceful negotiation
+    of new political institutions. Explaining why regimes break down, why new ones
+    emerge, and how these new regimes are consolidated are among the most important
+    questions in political science. Not surprisingly, regime change has obsessed scholars
+    for centuries, from Aristotle to Machiavelli to Marx to current theorists of democratization.
+    You will review several broad explanations for regime change before turning to
+    more detailed examination of some of history''s most famous and theoretically
+    interesting political transitions: the collapse of the Weimar Republic in Germany;
+    democratic breakdown, the consolidation of military dictatorship, and re-democratization
+    in Chile; the breakdown of British colonial rule in the Massachussets Bay Colony;
+    and protracted political transition in Mexico. There will be shorter discussions
+    of democratization in Spain, South Africa, and South Korea; as well as democratic
+    collapse in Brazil, Austria, and Italy.'
+  :publisher:
+  :location:
+  :subjects:
+  - Coups
+  - Civil war
+  - Revolutions
+  - Institutional crisis
+  - Democratization
+  - Southern Europe
+  - Eastern Europe
+  - Developing world
+  :score: '8.3983965'
+  :content_type: Learning object
+  :date_range:
+  :dates:
+  - kind: Publication date
+    value: 2002-06
+    range:
+  :contributors:
+  - kind: author
+    value: Lawson, Chappell
+  - kind: department
+    value: Massachusetts Institute of Technology. Department of Political Science
+  :highlight:
+  - matchedField: summary
+    matchedPhrases:
+    - Coups, civil wars, revolutions, and peaceful transitions are the "real <span
+      class="highlight">stuff</span>" of political science.
+  :source_link: https://dspace.example.edu/handle/1721.1/145393
