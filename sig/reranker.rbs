@@ -20,6 +20,15 @@ module Reranker
   class ZscoreScorer < Scorer
   end
 
+  class HybridScorer < Scorer
+  end
+
+  class GapScorer < Scorer
+  end
+
+  class GapDemotionScorer < Scorer
+  end
+
   class Reranker
     def initialize(scorer: Scorer) -> void
     def rerank(list_a: Array[Hash[Symbol, untyped]], list_b: Array[Hash[Symbol, untyped]] | nil, query: String | nil) -> Array[Hash[Symbol, untyped]]

@@ -8,9 +8,35 @@ See the [design and acceptance checklist](../docs/ranking-smoke-test.md).
 
 ```sh
 bundle exec rake evaluate BASELINE=zipper CHALLENGER=zscore DEPTH=50
-bundle exec rake evaluate BASELINE=zscore CHALLENGER=simple DEPTH=20
+bundle exec rake evaluate BASELINE=zipper CHALLENGER=gap DEPTH=20
+bundle exec rake evaluate BASELINE=gap CHALLENGER=gap_demotion DEPTH=20
+bundle exec rake evaluate BASELINE=zscore CHALLENGER=hybrid DEPTH=20
+bundle exec rake evaluate BASELINE=zipper CHALLENGER=hybrid DEPTH=20
 bundle exec rake test
 ```
+
+The experimental `hybrid` scorer promotes up to three consecutive leading
+records per source with a within-source sample z-score of at least 2.
+When both heads qualify, higher z wins and ties favor list A. The remaining
+records alternate starting with the source opposite the last promotion
+(A if none qualified). This preserves backend order but can change which
+source leads every subsequent pair. The threshold and cap are hypotheses
+to evaluate.
+
+The experimental `gap` scorer finds the largest drop between adjacent scores
+in each source (earliest on ties). It promotes the records above that drop
+if the drop follows rank 1–5, spans at least 25% of the source score range,
+and is at least three times the mean drop across all adjacent pairs.
+Increases count as zero. Lists with fewer than four records, missing or
+non-finite scores, or no drop contribute no promotions. Both the promoted
+records and the remaining records keep their relative zipper order.
+
+The experimental `gap_demotion` scorer uses the same drop detection as
+`gap`. Each record below the drop gets an adjusted source rank equal to its
+original rank plus five times the drop's share of that source's score
+range. A 60% drop adds three ranks. Sort ascending by adjusted rank, with A
+first on ties. The penalty applies independently to both sources, preserves
+each source's order and leaves ordinary zipper order when neither qualifies.
 
 Register additional deterministic scorer classes in `Runner::SCORERS`. The
 runner instantiates each with no arguments, calls the local gem, and requires

@@ -8,6 +8,9 @@ module Evaluation
     SCORERS = {
       "zipper" => Reranker::ZipperMergeScorer,
       "zscore" => Reranker::ZscoreScorer,
+      "hybrid" => Reranker::HybridScorer,
+      "gap" => Reranker::GapScorer,
+      "gap_demotion" => Reranker::GapDemotionScorer,
       "simple" => Reranker::SimpleScorer
     }.freeze
     DEPTHS = [[20, 20], [50, 50], [100, 100], [50, 10], [10, 50]].freeze
