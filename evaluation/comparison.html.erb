@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Reranker · Merge comparison</title>
+<style>
+*{box-sizing:border-box}body{margin:auto;padding:2rem;max-width:1240px;background:#f5f5ef;color:#162d34;font:16px/1.5 system-ui}
+a{color:#005c67}h1,h2,h3{line-height:1.15;letter-spacing:-.03em}h1{font-size:2.4rem}
+header,section{margin-bottom:2rem}pre,article,nav{background:white;border:1px solid #ccd6d4;border-radius:10px;padding:1rem}
+pre{white-space:pre-wrap;overflow-wrap:anywhere;font-size:.9rem}nav a{display:block;padding:.35rem}
+section{border-top:3px solid #163e46;padding-top:1rem}section>a{float:right}
+.pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem}
+article{overflow-wrap:anywhere}article h3{margin:0;font-size:1.5rem}
+small,details,td,th{font-size:.86rem}small{display:block;color:#445965}
+table{width:100%;text-align:left}summary{cursor:pointer;color:#005c67}details{margin:.75rem 0}
+ol{padding-left:2rem}li{padding:.6rem 0;border-top:1px solid #dfe5e4;min-height:6rem}
+li::marker{font-weight:bold}b{font-size:.8rem;background:#d9eeee;padding:.1rem .35rem;border-radius:4px}
+.timdex{background:#e8e2ff}strong{color:#843906}p{margin:.5rem 0}
+@media(max-width:760px){body{padding:1rem}.pair{display:block}article{margin:1rem 0}}
+</style>
+<header id="top"><small>RERANKER / OFFLINE SMOKE TEST</small>
+<h1><%= h @names.last %> vs <%= h @names.first %></h1>
+<pre><%= h summary %></pre>
+<nav aria-label="Search cases">
+<% @rows.each_with_index do |row, i| %>
+<a href="#case-<%= i %>"><%= h row[:search][:id] %> · <%= h row[:search][:query] %> ·
+<%= h(row[:reason] || format("%s %+.4f", Metrics::PRIMARY[row[:search][:kind]], row[:delta])) %></a>
+<% end %>
+</nav></header>
+<% @rows.each_with_index do |row, i| %>
+<% search = row[:search] %>
+<section id="case-<%= i %>"><a href="#top">All cases ↑</a>
+<small><%= h search[:kind] %> / <%= h search[:id] %></small>
+<h2><%= h search[:query] %></h2>
+<p><%= h search[:intent] %></p>
+<% if row[:reason] %><strong>Excluded · <%= h row[:reason] %> <%= h search[:error] %></strong><% end %>
+<% if row[:runs] %>
+<% row[:inputs].each_with_index do |list, n| %>
+<small><%= n.zero? ? "Primo" : "TIMDEX" %> (<%= list.size %>) · min / lower median / max · <%= h score_range(list) %></small>
+<% end %>
+<% titles = row[:inputs].flatten.map { |r| r[:title].to_s.strip.downcase }.tally %>
+<% positions = row[:runs].first[:records].map { |r| r[:id] }.each_with_index.to_h %>
+<div class="pair">
+<% row[:runs].each_with_index do |run, side| %>
+<% diag = run[:diagnostics] %>
+<article><h3><%= h run[:name] %></h3>
+<p><%= h(run[:scores].map { |k,v| format("%s %.4f", k, v) }.join(" · ")) unless row[:reason] %></p>
+<small>Top 10 · Primo <%= diag[:mix].fetch(:primo,0) %> / TIMDEX <%= diag[:mix].fetch(:timdex,0) %>
+ · Longest run <%= diag[:longest] %> · Within-source inversions (adjacent) <%= diag[:reversals] %></small>
+<details><summary>Top-10 sensitivity</summary>
+<p>Simulated prefixes and score changes. Shared compares each variant with this scorer’s main top 10. Moved counts shared records that changed rank.</p>
+<table><tr><th>Probe</th><th>Actual P/T</th><th>Shared</th><th>Moved</th></tr>
+<% diag[:probes].each do |label, actual, shared, total, moved| %>
+<tr><td><%= h label %></td><td><%= actual %></td><td><%= shared %>/<%= total %></td><td><%= moved %></td></tr>
+<% end %></table></details>
+<ol>
+<% run[:records].each_with_index do |r, j| %>
+<% label = row[:labels].fetch(r[:id].to_sym, {}) %>
+<li><b class="<%= r[:source] %>"><%= r[:source] %> #<%= r[:rank] %></b>
+<b>Grade <%= h(label[:grade] || "?") %></b>
+<%= format("%+d places", positions[r[:id]] - j) if side == 1 %>
+<% if Array(search[:targets]).include?(r[:id]) %><strong>Target</strong><% end %>
+<div><%= h r[:title] %>
+<% if titles[r[:title].to_s.strip.downcase] > 1 %><strong>Repeated title</strong><% end %></div>
+<small><%= h r[:id] %> · raw <%= h(r[:score] || "missing") %>
+<%= format(" · z %.4f", r[:normalized_score]) if r[:normalized_score] %></small>
+<small><%= h label[:rationale] %></small></li>
+<% end %></ol></article>
+<% end %></div>
+<% end %></section>
+<% end %>
+</html>

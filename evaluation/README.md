@@ -1,0 +1,63 @@
+# Local merge smoke test
+
+From the repository root, run `bundle exec rake evaluate`. Open
+`tmp/evaluation/comparison.html` directly in a browser. Each run replaces that
+file. The default cases and grades in [synthetic.rb](synthetic.rb) are invented
+to exercise the evaluator. They provide no evidence about real search quality.
+See the [design and acceptance checklist](../docs/ranking-smoke-test.md).
+
+```sh
+bundle exec rake evaluate BASELINE=zipper CHALLENGER=zscore DEPTH=50
+bundle exec rake evaluate BASELINE=zscore CHALLENGER=simple DEPTH=20
+bundle exec rake test
+```
+
+Register additional deterministic scorer classes in `Runner::SCORERS`. The
+runner instantiates each with no arguments, calls the local gem, and requires
+each input ID exactly once in the output. Depth applies to each source. The
+sensitivity probes take prefixes of the full snapshot independently of that
+setting. They do not issue new searches.
+
+## Reading the results
+
+The terminal compares the challenger with the baseline. Positive deltas mean
+the challenger did better. Topical wins use nDCG@10 and known-item wins use
+reciprocal rank. A difference within 1e-12 counts as a tie. The report links
+each query to the rankings, including excluded cases when capture succeeded.
+Positive movement means a record moved closer to first place. Repeated titles
+are hints only. The two records retain distinct IDs and grades.
+
+Try **atlas** for a singleton target, **depth** for sensitivity to capture
+size, and **missing** for diagnostics with incomplete judgments. The score
+summary excludes incomplete topical pools even if only a lower-ranked
+candidate is ungraded. Known-item cases use target IDs independently of grades.
+
+## Replaying local JSON
+
+The runner reads local files only. Capture and judging are separate steps.
+To exercise the file format with synthetic data, from the repository root run
+
+```sh
+mkdir -p tmp/evaluation/example
+bundle exec ruby -rjson -r./evaluation/synthetic -e '
+  %w[snapshot judgments].zip(Evaluation::Synthetic.build).each do |name, data|
+    File.write("tmp/evaluation/example/#{name}.json", JSON.pretty_generate(data))
+  end'
+bundle exec rake evaluate EVAL_DATA=tmp/evaluation/example
+```
+
+- `snapshot.json` has a unique version and an array of cases. Each case has
+  a string ID, query, intent, kind (`topical` or `known`), and ordered
+  `primo` and `timdex` arrays. Records have a source-local ID, title and
+  raw score. Array position supplies rank. Use an empty array for a successful
+  empty response and an `error` string on the case for failed capture.
+  Known cases list acceptable source-qualified IDs in `targets`.
+- Optional `judgments.json` has its own version, the matching `snapshot`
+  version, and `labels` keyed by case ID then source-qualified ID, e.g.
+  `timdex:1`. Values contain an integer grade from 0 to 3 and a rationale.
+  Missing or null grades are unjudged. Omit the file to run diagnostics
+  without grades.
+
+Keep sensitive inputs and reports under ignored `tmp/evaluation/`. Version
+new captures separately and record provenance as specified in the design.
+Quepid remains the place to validate promising changes.
