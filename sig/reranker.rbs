@@ -17,6 +17,12 @@ module Reranker
   class ZipperMergeScorer < Scorer
   end
 
+  class TitleZipperScorer < ZipperMergeScorer
+  end
+
+  class TitleWeightedScorer < Scorer
+  end
+
   class ZscoreScorer < Scorer
   end
 

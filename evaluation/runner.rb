@@ -7,6 +7,8 @@ module Evaluation
   class Runner
     SCORERS = {
       "zipper" => Reranker::ZipperMergeScorer,
+      "title_zipper" => Reranker::TitleZipperScorer,
+      "title_weighted" => Reranker::TitleWeightedScorer,
       "zscore" => Reranker::ZscoreScorer,
       "hybrid" => Reranker::HybridScorer,
       "gap" => Reranker::GapScorer,

@@ -8,6 +8,7 @@ See the [design and acceptance checklist](../docs/ranking-smoke-test.md).
 
 ```sh
 bundle exec rake evaluate BASELINE=zipper CHALLENGER=zscore DEPTH=50
+bundle exec rake evaluate BASELINE=title_zipper CHALLENGER=title_weighted DEPTH=20
 bundle exec rake evaluate BASELINE=zipper CHALLENGER=gap DEPTH=20
 bundle exec rake evaluate BASELINE=gap CHALLENGER=gap_demotion DEPTH=20
 bundle exec rake evaluate BASELINE=zscore CHALLENGER=hybrid DEPTH=20

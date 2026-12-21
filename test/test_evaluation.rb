@@ -9,6 +9,17 @@ class TestEvaluation < Minitest::Test
     @runner = Evaluation::Runner.new(@snapshot, @judgments)
   end
 
+  def test_title_scorers_use_qualified_catalog_ids
+    primo = [{ id: "primo:cdi_123", title: "Inventing Temperature" }]
+    timdex = (1..5).map { |n| { id: "timdex:alma:#{n}", title: "Inventing Temperature" } }
+    lists = [primo, timdex]
+
+    zipper = @runner.rank("title_zipper", lists, "inventing temperature")
+    weighted = @runner.rank("title_weighted", lists, "inventing temperature")
+    assert_equal [timdex.first, primo.first, *timdex.drop(1)], zipper
+    assert_equal [*timdex.take(4), primo.first, timdex.last], weighted
+  end
+
   def test_design_example
     pool = %w[p1 p2 t1].map { |id| { id: id } }
     merged = pool.values_at(0, 2, 1)

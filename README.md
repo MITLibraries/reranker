@@ -50,6 +50,27 @@ merged.each do |item|
 end
 ```
 
+### Choosing a source by title
+
+`TitleZipperScorer` alternates records starting with the source whose first
+title best matches the query. `TitleWeightedScorer` takes four records from
+that source and one from the other, repeating until either list runs out.
+Both preserve source order and append remaining records.
+
+```ruby
+scorer = Reranker::TitleZipperScorer.new # or Reranker::TitleWeightedScorer.new
+merged = Reranker::Reranker.new(scorer).rerank(primo, timdex, query: "ground source heat pumps")
+```
+
+Both compare distinct words in the query and each first record's `title`
+using Sørensen–Dice similarity. Text is Unicode-normalized (NFKC) and
+case-folded. Punctuation separates words. Missing text scores zero.
+List A wins ties, including a missing query, except when both titles have
+the query's exact word set and list B starts with an Alma record.
+Alma is identified by a numeric MMS ID prefixed with `alma` or `alma:`
+in `identifier` or `id`, optionally qualified by the API name.
+Supply Primo as list A and TIMDEX as list B to reproduce the evaluation.
+
 ### Reranking a Single List
 
 ```ruby
