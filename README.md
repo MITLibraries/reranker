@@ -71,6 +71,21 @@ Alma is identified by a numeric MMS ID prefixed with `alma` or `alma:`
 in `identifier` or `id`, optionally qualified by the API name.
 Supply Primo as list A and TIMDEX as list B to reproduce the evaluation.
 
+### Metadata-weighted merge
+
+`MetadataWeightedScorer` starts with the title-weighted choice. It can
+favor a competing book over an article or review if the query contains
+all words in the book’s main title (before a colon, at least two distinct
+words). Remaining words must appear in the subtitle or contributors.
+For articles, a contributor word must also match the query or an article
+contributor. Reviews need no contributor match.
+
+Use `format` for Book, Article or Review and `creators` or `contributors`
+for arrays of strings or hashes with a `value`. An ISBN in `identifiers`
+(kind and value) can suggest a book when format is unavailable. This
+heuristic can mistake a chapter for a book or match unrelated authors
+who share a name. The scorer preserves order within each source.
+
 ### Reranking a Single List
 
 ```ruby

@@ -88,3 +88,12 @@ bundle exec rake evaluate EVAL_DATA=tmp/evaluation/example
 Keep sensitive inputs and reports under ignored `tmp/evaluation/`. Version
 new captures separately and record provenance as specified in the design.
 Quepid remains the place to validate promising changes.
+
+### Metadata-weighted merge
+
+Run `bundle exec rake evaluate BASELINE=title_weighted CHALLENGER=metadata_weighted DEPTH=20`.
+The experimental scorer keeps the 4:1 merge and can reverse its direction
+when a book competes with an article or review. Include `format`, `creators`
+or `contributors` and, if available, `identifiers` in snapshots. An ISBN
+is a provisional book signal only when the format is missing or unknown.
+A title-only snapshot will reproduce title weighting.

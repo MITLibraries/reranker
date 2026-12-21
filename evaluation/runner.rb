@@ -9,6 +9,7 @@ module Evaluation
       "zipper" => Reranker::ZipperMergeScorer,
       "title_zipper" => Reranker::TitleZipperScorer,
       "title_weighted" => Reranker::TitleWeightedScorer,
+      "metadata_weighted" => Reranker::MetadataWeightedScorer,
       "zscore" => Reranker::ZscoreScorer,
       "hybrid" => Reranker::HybridScorer,
       "gap" => Reranker::GapScorer,
