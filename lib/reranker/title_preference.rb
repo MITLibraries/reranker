@@ -18,7 +18,7 @@ module Reranker
     end
 
     def title_words(text)
-      text.to_s.unicode_normalize(:nfkc).downcase(:fold).scan(/[\p{L}\p{N}]+/).uniq
+      text.to_s.unicode_normalize(:nfkc).downcase(:fold).scan(/[\p{L}\p{M}\p{N}]+/).uniq
     end
 
     # Sørensen–Dice similarity of distinct words, ignoring order and repetition.

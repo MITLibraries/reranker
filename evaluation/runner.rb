@@ -80,7 +80,10 @@ module Evaluation
         ["#{a}/#{b}", [lists.first.take(a), lists.last.take(b)]]
       end
       primo, timdex = inputs
-      variants["Primo ×100"] = [primo.map { |r| r.merge(score: r[:score].to_f * 100) }, timdex]
+      scaled_primo = primo.map do |record|
+        record[:score].nil? ? record : record.merge(score: record[:score].to_f * 100)
+      end
+      variants["Primo ×100"] = [scaled_primo, timdex]
       unless primo.empty?
         high = primo.map { |r| r[:score].to_f.abs }.max
         variants["Primo outlier"] = [[primo.first.merge(score: [high, 1].max * 1000)] + primo.drop(1), timdex]

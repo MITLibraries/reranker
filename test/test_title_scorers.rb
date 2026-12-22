@@ -25,6 +25,10 @@ class TestTitleScorers < Minitest::Test
     assert_leads_b("ＳＴＲＡＳＳＥ pump", "pump", "Pump_pump—Straße")
   end
 
+  def test_retains_combining_marks_when_comparing_titles
+    assert_leads_b("कला", "कल", "कला")
+  end
+
   def test_catalog_breaks_only_perfect_word_set_ties
     assert_leads_b("heat pump", "Heat pump", "pump: HEAT", identifier: "alma:123")
     assert_leads_b("heat pump", "Heat pump", "pump: HEAT", id: "timdex:alma:123")

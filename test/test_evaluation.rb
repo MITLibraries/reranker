@@ -64,6 +64,18 @@ class TestEvaluation < Minitest::Test
     assert_equal [10, 10, 0], zscore.assoc("Primo ×100").last(3)
   end
 
+  def test_scaling_probe_preserves_missing_scores_for_gap_scorer
+    primo = [9, 8, nil, 0, 0].each_with_index.map do |score, i|
+      { id: "p#{i}", score: score, source: :primo, rank: i + 1 }
+    end
+    timdex = [{ id: "t0", score: 1, source: :timdex, rank: 1 }]
+    lists = [primo, timdex]
+    ranked = @runner.rank("gap", lists, "test")
+    probes = @runner.send(:diagnostics, "gap", lists, lists, "test", ranked)[:probes]
+
+    assert_equal 0, probes.assoc("Primo ×100").last
+  end
+
   def test_snapshot_mismatch_and_duplicate_records
     assert_raises(ArgumentError) { Evaluation::Runner.new(@snapshot, @judgments.merge(snapshot: "wrong")) }
     records = @snapshot[:cases].first[:primo]
