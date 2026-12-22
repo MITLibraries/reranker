@@ -9,7 +9,8 @@
 
 ### Changed
 
-- `ZscoreScorer` now ranks by per-source `:normalized_score` and preserves input order on ties, with the first source before the second. Returned records no longer include `:renormalized_score`. Callers that read it should use `:normalized_score` instead.
+- `ZscoreScorer` now ranks by per-source `:normalized_score` and preserves input order on ties, with the first source before the second.
+- Removed `ZscoreScorer#normalize_merged_list` and the `:renormalized_score` field from returned records. Use `:normalized_score` to read the score used for ranking.
 
 ## [0.1.0] - 2026-07-09
 
