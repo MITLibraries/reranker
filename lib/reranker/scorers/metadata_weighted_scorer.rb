@@ -36,7 +36,7 @@ module Reranker
 
     def book?(record)
       format = field(record, :format).to_s.downcase
-      return format == "book" unless ["", "unknown format"].include?(format)
+      return format == "book" unless ["", "unknown format", "not specified"].include?(format)
 
       Array(field(record, :identifiers)).any? do |id|
         id.is_a?(Hash) && field(id, :kind).to_s.casecmp?("ISBN") && !field(id, :value).to_s.empty?

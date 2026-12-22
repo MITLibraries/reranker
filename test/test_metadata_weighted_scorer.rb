@@ -29,6 +29,8 @@ class TestMetadataWeightedScorer < Minitest::Test
     book = { "title" => "River Studies", "identifiers" => [{ "kind" => "ISBN", "value" => "123" }] }
     review = { "format" => "Review", "title" => "River Studies" }
     assert_equal book, @scorer.score([review], [book], query: "river studies").first
+    unspecified = book.merge("format" => "Not specified")
+    assert_equal unspecified, @scorer.score([review], [unspecified], query: "river studies").first
     assert_equal review, @scorer.score([review], [book.merge("format" => "Chapter")], query: "river studies").first
   end
 
