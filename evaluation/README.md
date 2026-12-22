@@ -4,7 +4,6 @@ From the repository root, run `bundle exec rake evaluate`. Open
 `tmp/evaluation/comparison.html` directly in a browser. Each run replaces that
 file. The default cases and grades in [synthetic.rb](synthetic.rb) are invented
 to exercise the evaluator. They provide no evidence about real search quality.
-See the [design and acceptance checklist](../docs/ranking-smoke-test.md).
 
 ```sh
 bundle exec rake evaluate BASELINE=zipper CHALLENGER=zscore DEPTH=50
@@ -39,11 +38,27 @@ range. A 60% drop adds three ranks. Sort ascending by adjusted rank, with A
 first on ties. The penalty applies independently to both sources, preserves
 each source's order and leaves ordinary zipper order when neither qualifies.
 
-Register additional deterministic scorer classes in `Runner::SCORERS`. The
-runner instantiates each with no arguments, calls the local gem, and requires
+The runner uses the names in the gem’s `Reranker::SCORERS` registry. The
+`random` scorer can produce different rankings across runs. The runner
+instantiates each scorer with no arguments and requires
 each input ID exactly once in the output. Depth applies to each source. The
 sensitivity probes take prefixes of the full snapshot independently of that
 setting. They do not issue new searches.
+
+From the Reranker checkout, run the full test suite with
+`bundle exec rake test`. To exercise every scorer in the offline runner,
+compare each option with `zipper` on the synthetic data:
+
+```sh
+for scorer in title_zipper title_weighted metadata_weighted zscore hybrid gap gap_demotion simple random; do
+  bundle exec rake evaluate BASELINE=zipper CHALLENGER="$scorer" DEPTH=20 || break
+  cp tmp/evaluation/comparison.html "tmp/evaluation/zipper-vs-$scorer.html" || break
+done
+```
+
+Set `EVAL_DATA` to a captured snapshot directory before the loop to reuse
+the same candidates across comparisons. Each run writes `comparison.html`.
+The loop saves a separate copy for each scorer.
 
 ## Reading the results
 

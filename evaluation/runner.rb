@@ -5,17 +5,6 @@ require_relative "metrics"
 
 module Evaluation
   class Runner
-    SCORERS = {
-      "zipper" => Reranker::ZipperMergeScorer,
-      "title_zipper" => Reranker::TitleZipperScorer,
-      "title_weighted" => Reranker::TitleWeightedScorer,
-      "metadata_weighted" => Reranker::MetadataWeightedScorer,
-      "zscore" => Reranker::ZscoreScorer,
-      "hybrid" => Reranker::HybridScorer,
-      "gap" => Reranker::GapScorer,
-      "gap_demotion" => Reranker::GapDemotionScorer,
-      "simple" => Reranker::SimpleScorer
-    }.freeze
     DEPTHS = [[20, 20], [50, 50], [100, 100], [50, 10], [10, 50]].freeze
 
     def initialize(snapshot, judgments, names: %w[zipper zscore], depth: 50)
@@ -42,7 +31,7 @@ module Evaluation
     end
 
     def rank(name, lists, query)
-      scorer = Reranker::Reranker.new(SCORERS.fetch(name).new)
+      scorer = Reranker::Reranker.new(Reranker::SCORERS.fetch(name).new)
       records = scorer.rerank(*Marshal.load(Marshal.dump(lists)), query: query)
       ids = records.map { |r| r.fetch(:id) }
       raise "Lost or duplicated candidates" unless ids.sort == lists.flatten.map { |r| r.fetch(:id) }.sort
