@@ -5,9 +5,28 @@ require_relative "reranker/scorer"
 require_relative "reranker/scorers/random_scorer"
 require_relative "reranker/scorers/simple_scorer"
 require_relative "reranker/scorers/zipper_merge_scorer"
+require_relative "reranker/scorers/title_zipper_scorer"
+require_relative "reranker/scorers/title_weighted_scorer"
+require_relative "reranker/scorers/metadata_weighted_scorer"
 require_relative "reranker/scorers/zscore_scorer"
+require_relative "reranker/scorers/hybrid_scorer"
+require_relative "reranker/scorers/gap_scorer"
+require_relative "reranker/scorers/gap_demotion_scorer"
 
 module Reranker
+  SCORERS = {
+    "zipper" => ZipperMergeScorer,
+    "title_zipper" => TitleZipperScorer,
+    "title_weighted" => TitleWeightedScorer,
+    "metadata_weighted" => MetadataWeightedScorer,
+    "zscore" => ZscoreScorer,
+    "hybrid" => HybridScorer,
+    "gap" => GapScorer,
+    "gap_demotion" => GapDemotionScorer,
+    "simple" => SimpleScorer,
+    "random" => RandomScorer
+  }.freeze
+
   class Error < StandardError; end
 
   # Main class for reranking items using a pluggable scorer.
